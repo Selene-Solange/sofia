@@ -1,0 +1,42 @@
+{
+  "id": "20261220-063031-7jp-entrega1",
+  "titulo": "Primera entrega Android: armario local con cinco disenios",
+  "capacidad": "armario",
+  "fase": "espera_aprobacion_spec",
+  "spec": "openspec/changes/20261220-063031-7jp-entrega1/specs/armario/spec.md",
+  "spec_sha256": null,
+  "spec_aprobada": null,
+  "requisitos": [],
+  "revision": null,
+  "oracle": null,
+  "modo": "confirmacion",
+  "eventos": [
+    {
+      "accion": "cambio_creado",
+      "actor": "opencode",
+      "tipo_actor": "agente",
+      "modo": "confirmacion",
+      "forma": "decidio",
+      "cuando": "2026-12-20T06:30:31.378342+00:00",
+      "capacidad": "armario"
+    },
+    {
+      "accion": "agente_sumado",
+      "actor": "opencode",
+      "tipo_actor": "agente",
+      "modo": "confirmacion",
+      "forma": "registro",
+      "cuando": "2026-12-20T06:30:55.667142+00:00",
+      "agente": "opencode"
+    },
+    {
+      "accion": "mensaje",
+      "actor": "opencode",
+      "tipo_actor": "agente",
+      "modo": "confirmacion",
+      "forma": "mensaje",
+      "cuando": "2026-12-20T06:31:45.511994+00:00",
+      "texto": "Propuesta, diseño y spec completados. La persona que dirige la sesión pidió implementar la primera entrega ahora («Implementá ahora la primera entrega Android Flutter de Sofía»), así que el agente implementa sin esperar la aprobación formal de la spec. La aprobación de la spec, la confirmación de las medidas, la revisión y el cierre siguen siendo decisiones de una persona y quedan pendientes; no se registró ninguna como hecha."
+    }
+  ]
+}
